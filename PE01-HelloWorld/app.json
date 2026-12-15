@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "HelloWorld",
+    "slug": "pe01-helloworld",
+    "version": "1.0.0",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
